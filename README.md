@@ -3,7 +3,15 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ Hi, I'm Joey (Joseph Linao), a software developer based in Melbourne.
+
+I finished my Computer Science degree at Swinburne and I'm now doing a Master of Artificial Intelligence at La Trobe. My focus there is LLMs, machine learning and deep learning.
+
+I was building software before uni made it official. My work covers full-stack web, AI/ML and game development: REST APIs, WordPress builds, federated learning pipelines and game engine scripting. Some of it was for internships and uni clubs, and the rest is my own projects.
+
+I mostly work in Python, JavaScript, C++ and C#. I also speak Chinese.
+
+Away from the keyboard I play electric guitar, shoot pool, train in martial arts, paint miniatures, and watch more anime than I'd like to admit.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
